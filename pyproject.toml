@@ -1,0 +1,28 @@
+[project]
+name = "multi-agentic-text-to-sql"
+version = "0.1.0"
+description = "Guarded Text-to-SQL Data Analyst (MySQL + LangGraph + Streamlit)"
+requires-python = ">=3.14"
+dependencies = [
+    "cryptography>=51.0.1",
+    "langchain-google-genai>=4.5.4",
+    "langchain-openai>=1.8.7",
+    "langgraph>=1.2.25",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pydantic>=2.14.4",
+    "pymysql>=1.2.4",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.10",
+    "sqlglot>=30.38.0",
+    "streamlit>=1.68.0",
+    "tabulate>=0.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
